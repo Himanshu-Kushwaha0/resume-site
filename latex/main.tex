@@ -1,0 +1,162 @@
+\documentclass[10pt,a4paper]{altacv}
+\geometry{left=1.25cm,right=1.25cm,top=1.2cm,bottom=1.2cm,columnsep=1.0cm}
+
+\usepackage[rm]{roboto}
+\usepackage[defaultsans]{lato}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{xcolor}
+\definecolor{Accent}{HTML}{2563EB}
+\definecolor{Heading}{HTML}{111827}
+\definecolor{Body}{HTML}{1F2937}
+\colorlet{accent}{Accent}
+\colorlet{heading}{Heading}
+\colorlet{body}{Body}
+\colorlet{emphasis}{Heading}
+\colorlet{headingrule}{Heading}
+
+\setlength{\parindent}{0pt}
+
+% ===== Header =====
+\name{Himanshu Kushwaha}
+\tagline{DevOps Intern / DevOps Engineer}
+\personalinfo{
+  \email{Kushwahahimanshu57@gmail.com}
+  \phone{+91 7999916500}
+  \linkedin{himanshu-kushwaha0}
+  \github{Himanshu-Kushwaha0}
+  \homepage{github.com/Himanshu-Kushwaha0/himanshu-portfolio}
+  % \location{Gandhinagar, Gujarat (Current) | Rewa, Madhya Pradesh (Permanent)}
+}
+
+\begin{document}
+\makecvheader
+\vspace{-0.6em}
+
+% ===== Summary =====
+\cvsection{Summary}
+DevOps Intern/Engineer with hands-on experience in CI/CD automation (Jenkins), containerization (Docker),
+orchestration (Kubernetes: KIND/Minikube), GitOps delivery (ArgoCD), and monitoring/observability
+(Prometheus, Grafana, Kiali). AWS operations (EC2) experience; familiar with S3 and IAM concepts.
+Strong foundation in Linux, networking basics, and Python scripting.
+
+\columnratio{0.62}
+\begin{paracol}{2}
+
+% ===================== LEFT COLUMN =====================
+\cvsection{Experience}
+
+\cvevent{Intern — BISAG-N (Government of India institute)}{DevOps Engineer (Intern)}{Jan 2025 -- Jun 2025}{}
+\begin{itemize}
+\item Assisted in designing and implementing CI/CD pipelines using Jenkins to improve release reliability and reduce manual deployment effort.
+\item Containerized application components using Docker and supported Kubernetes (KIND) deployments for scalable rollouts in non-production environments.
+\item Automated deployment workflows using ArgoCD (GitOps-style) to keep environments consistent across systems.
+\item Implemented monitoring dashboards with Prometheus and Grafana to improve observability and speed up incident triage.
+\item Supported service-to-service traffic visibility using Istio and Kiali to debug routing and connectivity issues.
+\item Worked across AWS and local virtualization/Windows setups to support deployment, troubleshooting, and performance checks.
+\end{itemize}
+
+\divider
+
+\cvevent{DevOps Intern — Rostris Verse Pvt. Ltd.}{}{Dec 2025 -- Jun 2025}{}
+\begin{itemize}
+\item Supported CI/CD automation with Jenkins and Docker for repeatable builds and deployments.
+\item Deployed and scaled workloads on Kubernetes (Minikube) and validated rollout/rollback behavior in staging-like setups.
+\item Monitored services using Prometheus + Grafana and helped identify bottlenecks during deployments.
+\item Used Istio + Kiali for service mesh visibility during releases and debugging.
+\end{itemize}
+
+% ===== Projects (final) =====
+\cvsection{Projects}
+
+\cvevent{Webmaster}{Vite, React, Node | AWS EC2 (CLI) | Docker | Kubernetes (Minikube) | Istio | NGINX + SSL}{}{}
+\href{https://github.com/Himanshu-Kushwaha0/Webmaster}{github.com/Himanshu-Kushwaha0/Webmaster}
+\begin{itemize}
+\item Provisioned and managed AWS EC2 using AWS CLI (\texttt{aws configure}); applied IAM-based access practices for operational tasks.
+\item Built CI/CD automation using Jenkins and GitHub Actions to build and deploy the app with consistent release steps.
+\item Dockerized the application and deployed on EC2; configured NGINX reverse proxy and enabled SSL for secure public access via a domain.
+\item Implemented observability using Prometheus + Grafana dashboards and used Kiali for service-mesh visibility during releases.
+\item Troubleshot Istio traffic management to reroute traffic across multiple pods and stabilize service routing behavior.
+\end{itemize}
+
+\divider
+
+\cvevent{projectbolt}{Vite, React, Node | AWS EC2 | Docker | Kubernetes (Minikube) | Istio | Prometheus/Grafana}{}{}
+\href{https://github.com/Himanshu-Kushwaha0/projectbolt}{github.com/Himanshu-Kushwaha0/projectbolt}
+\begin{itemize}
+\item Implemented CI/CD pipelines (Jenkins + GitHub Actions) to automate build/test/deploy stages and support smoother release cycles.
+\item Automated server setup and deployment routines using Ansible to reduce manual provisioning and configuration drift.
+\item Packaged the app with Docker and practiced Kubernetes deployment patterns on Minikube for scaling and controlled rollouts.
+\item Added observability using Prometheus and Grafana; used Kiali to inspect service-to-service traffic flows under Istio.
+\item Resolved networking issues related to Istio traffic routing across multiple pods, ensuring stable routing during rollouts.
+\end{itemize}
+
+\divider
+
+\cvevent{studyhub}{Vite, React, Node | AWS EC2 (CLI) | Docker | NGINX + SSL | Monitoring}{}{}
+\href{https://github.com/Himanshu-Kushwaha0/studyhub}{github.com/Himanshu-Kushwaha0/studyhub}
+\begin{itemize}
+\item Deployed the application on AWS EC2 using AWS CLI workflows; exposed a public domain for access.
+\item Containerized deployment using Docker and configured NGINX reverse proxy with SSL to enable secure HTTPS access.
+\item Implemented monitoring with Prometheus + Grafana to track key signals and support faster debugging.
+\item Supported networking checks during deployments, including routing validation and traffic behavior verification.
+\end{itemize}
+
+% ===================== RIGHT COLUMN =====================
+\switchcolumn
+
+\cvsection{Address}
+\textit{(Blank — edit if needed)}
+% Current: Gandhinagar, Gujarat \\
+% Permanent: Rewa, Madhya Pradesh
+
+\cvsection{Skills}
+\cvtag{Linux administration}
+\cvtag{OS fundamentals}
+\cvtag{Networking basics}
+\cvtag{Python scripting}
+\cvtag{Git/GitHub}
+
+\medskip
+
+\cvtag{CI/CD: Jenkins}
+\cvtag{GitHub Actions}
+\cvtag{Docker}
+\cvtag{Kubernetes (Minikube/KIND)}
+\cvtag{GitOps: ArgoCD}
+\cvtag{Monitoring: Prometheus}
+\cvtag{Grafana}
+\cvtag{Service Mesh: Istio}
+\cvtag{Kiali}
+\cvtag{NGINX}
+\cvtag{SSL/TLS}
+
+\medskip
+
+\cvtag{IaC: Terraform}
+\cvtag{IaC: Ansible}
+
+\medskip
+
+\cvtag{AWS (Hands-on): EC2}
+\cvtag{AWS (Familiar): IAM}
+\cvtag{AWS (Familiar): S3}
+
+\cvsection{Certificates}
+\begin{itemize}
+\item Java Programming from Accenture (Anudip foundation)
+\item SEBI -- Investor certificate
+\item Red Hat System Administration From REDHAT
+\end{itemize}
+
+\cvsection{Education}
+\cvevent{M.Tech (CSE)}{JNCT (RGPV Bhopal)}{Jul 2025 -- Jun 2027}{}
+\divider
+\cvevent{B.Tech (CSE)}{Aks University}{Jul 2021 -- Jun 2025}{}
+\divider
+\cvevent{Diploma in Electrical}{Shiksha Pvt. ITI}{Jul 2019 -- Jun 2021}{}
+\divider
+\cvevent{Diploma in Advance DCA}{STM Computer Pvt. Ltd.}{Feb 2024 -- Jun 2025}{}
+
+\end{paracol}
+\end{document}
